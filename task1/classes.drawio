@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="7rBR5ktHxclSJ9alMqqx">
+    <mxGraphModel dx="1102" dy="714" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Ship" vertex="1">
+          <mxGeometry height="240" width="200" x="10" y="10" as="geometry">
+            <mxRectangle height="30" width="70" x="310" y="210" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-2" parent="DaFRQ7pH0YmlZ53ZYtnN-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;name: str&lt;/div&gt;&lt;div&gt;displacement: int&lt;/div&gt;&lt;div&gt;ship_type: str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-4" parent="DaFRQ7pH0YmlZ53ZYtnN-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;spacing=1;" value="&lt;div&gt;__init__(): None&lt;/div&gt;set_name(): None&lt;div&gt;&lt;div&gt;get_name(): str&lt;/div&gt;&lt;div&gt;set_&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;displacement(): None&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;get_&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;displacement(): int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;set_type(): None&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;get_type(): str&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;show(): str&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;plus_load(): None&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;minus_load(): None&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="180" x="10" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0026" as="geometry">
+            <Array as="points" />
+            <mxPoint x="10" y="100" as="sourcePoint" />
+            <mxPoint x="210" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Menu" vertex="1">
+          <mxGeometry height="140" width="210" x="250" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-6" parent="DaFRQ7pH0YmlZ53ZYtnN-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ships: list" vertex="1">
+          <mxGeometry height="30" width="60" x="10" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-8" edge="1" parent="DaFRQ7pH0YmlZ53ZYtnN-5" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0026" as="geometry">
+            <Array as="points" />
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="200" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-9" parent="DaFRQ7pH0YmlZ53ZYtnN-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="__init__(): None&lt;div&gt;choose_ship(): Ship&lt;/div&gt;&lt;div&gt;run(): None&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="DaFRQ7pH0YmlZ53ZYtnN-10" edge="1" parent="1" source="DaFRQ7pH0YmlZ53ZYtnN-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="DaFRQ7pH0YmlZ53ZYtnN-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="180" as="sourcePoint" />
+            <mxPoint x="250" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
